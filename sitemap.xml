@@ -8,4 +8,5 @@
   <url><loc>https://apachewarrioracademy.com/instructor.html</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://apachewarrioracademy.com/contact.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://apachewarrioracademy.com/enroll.html</loc><priority>1.0</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://apachewarrioracademy.com/privacy.html</loc><priority>0.4</priority><changefreq>yearly</changefreq></url>
 </urlset>
