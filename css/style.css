@@ -884,7 +884,7 @@ body.dark-mode .enroll-disclaimer { color: rgba(200,184,154,0.5) !important; opa
   display: grid;
   grid-template-columns: 340px 1fr;
   gap: 5rem;
-  align-items: center;
+  align-items: start;
 }
 .founder-photo {
   aspect-ratio: 3/4;
@@ -2351,4 +2351,77 @@ a.hero-location-pill:active { transform: translateY(0); }
   .hero-btn-primary, .hero-btn-ghost { width: 100%; text-align: center; }
   .hero-content--centered .hero-meta { flex-direction: column; align-items: center; gap: 0.3rem; }
   .hero-meta-sep { display: none; }
+}
+
+/* Coach bio and photo gallery */
+#founder,
+.instructor-bio { scroll-margin-top: 96px; }
+.founder-text h2,
+.instructor-bio h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 0.95;
+  margin-bottom: 0.6rem;
+}
+.coach-subtitle {
+  font-family: var(--font-cond);
+  font-size: 0.82rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.4rem;
+}
+.coach-outcomes {
+  margin: 0 0 1.2rem 1.2rem;
+  padding: 0;
+}
+.coach-outcomes li {
+  font-weight: 300;
+  line-height: 1.7;
+  margin-bottom: 0.25rem;
+}
+.coach-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 3rem;
+  align-items: start;
+}
+.coach-gallery figure {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.coach-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.coach-gallery figcaption {
+  font-family: var(--font-cond);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  padding: 0.75rem 0.8rem 0.9rem;
+  color: rgba(44,36,22,0.75);
+}
+body.light-mode .coach-subtitle,
+body.light-mode .founder-text .coach-subtitle,
+body.light-mode .instructor-bio .coach-subtitle,
+body.light-mode .page-body .coach-subtitle { color: #8B1A1A; }
+body.light-mode .coach-outcomes li,
+body.light-mode .coach-gallery figcaption { color: rgba(44,36,22,0.75); }
+body.light-mode .coach-gallery figure { background: #F5EFE3; border-color: rgba(44,36,22,0.1); }
+body.dark-mode .coach-subtitle { color: #C8B89A !important; }
+body.dark-mode .coach-outcomes li,
+body.dark-mode .coach-gallery figcaption { color: rgba(237,229,213,0.78) !important; }
+body.dark-mode .coach-gallery figure { background: #3A3020; border-color: rgba(200,184,154,0.12); }
+@media (max-width: 1024px) {
+  .coach-gallery { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .coach-gallery { grid-template-columns: 1fr; gap: 1.1rem; }
+  .founder-text h2,
+  .instructor-bio h2 { font-size: clamp(1.8rem, 8vw, 2.4rem); }
 }
